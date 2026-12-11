@@ -98,6 +98,12 @@ Choose the exact skill for your use-case:
 ---
 """)
 
+    if d.get('related_guides'):
+        L.append('## 🧭 Companion Agent & Stack Guides' + chr(10))
+        for g in d['related_guides']:
+            L.append('- **[' + chr(96) + g['name'] + chr(96) + '](' + g['url'] + ')** — ' + g['summary'])
+        L.append(chr(10) + '---' + chr(10))
+
     L.append("""## 🛠️ Verification & Quality Gate
 
 Every skill cited in this repository is actively verified for reachability and token persistence:
